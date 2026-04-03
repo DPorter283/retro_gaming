@@ -1,0 +1,31 @@
+version: 2
+
+sources:
+  - name: main
+    description: "Raw video game sales data loaded via dbt seed"
+    tables:
+      - name: vgsales
+        description: "Raw video game sales data from Kaggle covering 1980-2016"
+        columns:
+          - name: Rank
+            description: "Global sales rank"
+          - name: Name
+            description: "Game title"
+          - name: Platform
+            description: "Gaming platform (e.g. NES, Wii, PS4)"
+          - name: Year
+            description: "Year of release, may contain N/A values"
+          - name: Genre
+            description: "Game genre"
+          - name: Publisher
+            description: "Game publisher"
+          - name: NA_Sales
+            description: "North America sales in millions"
+          - name: EU_Sales
+            description: "Europe sales in millions"
+          - name: JP_Sales
+            description: "Japan sales in millions"
+          - name: Other_Sales
+            description: "Rest of world sales in millions"
+          - name: Global_Sales
+            description: "Global sales in millions"

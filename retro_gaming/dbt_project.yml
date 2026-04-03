@@ -1,0 +1,20 @@
+name: 'retro_gaming'
+version: '1.0.0'
+config-version: 2
+
+profile: 'retro_gaming'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+models:
+  retro_gaming:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: view
+    marts:
+      +materialized: table

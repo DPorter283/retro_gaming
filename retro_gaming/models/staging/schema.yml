@@ -1,0 +1,36 @@
+version: 2
+
+models:
+  - name: stg_games
+    description: "Cleaned and renamed video game sales data"
+    columns:
+      - name: game_rank
+        description: "Global sales rank"
+        data_tests:
+          - not_null
+          - unique
+
+      - name: game_name
+        description: "Game title"
+        data_tests:
+          - not_null
+
+      - name: platform
+        description: "Gaming platform"
+        data_tests:
+          - not_null
+
+      - name: genre
+        description: "Game genre"
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['Sports', 'Platform', 'Racing', 'Role-Playing', 'Puzzle',
+                         'Misc', 'Shooter', 'Simulation', 'Action', 'Fighting',
+                         'Adventure', 'Strategy']
+
+      - name: global_sales_m
+        description: "Global sales in millions"
+        data_tests:
+          - not_null

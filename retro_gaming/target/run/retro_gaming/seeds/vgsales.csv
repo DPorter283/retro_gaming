@@ -1,0 +1,13 @@
+
+    
+    
+    
+    create table "retro_gaming"."main"."vgsales" ("Rank" integer,"Name" text,"Platform" text,"Year" text,"Genre" text,"Publisher" text,"NA_Sales" float8,"EU_Sales" float8,"JP_Sales" float8,"Other_Sales" float8,"Global_Sales" float8)
+  ;
+    -- dbt seed --
+    
+          COPY "retro_gaming"."main"."vgsales" FROM '/home/uie50572/dbt_retro_gaming/retro_gaming/seeds/vgsales.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        
+
+;
+  
